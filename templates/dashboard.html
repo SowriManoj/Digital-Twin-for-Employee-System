@@ -1,0 +1,43 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h1>Welcome {{ session['name'] }}</h1>
+
+<div class="cards">
+
+    <div class="card">
+
+        <h3>Total Users</h3>
+
+        <p>{{ total_users }}</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Total Admins</h3>
+
+        <p>{{ total_admins }}</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Total Logs</h3>
+
+        <p>{{ total_logs }}</p>
+
+    </div>
+
+    <div class="card">
+       
+         <h3>AI Threat Alerts</h3>
+   
+         <p>{{ high_risk }}</p>
+  
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Employee Management System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to Employee Management System</h1>
+
+        <a href="{{ url_for('login') }}" class="btn btn-primary">Login</a>
+
+        <a href="{{ url_for('register') }}" class="btn btn-secondary">Signup</a>
+
+    </div>
+
+</body>
+
+</html>

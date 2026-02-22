@@ -1,0 +1,59 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2>Employees</h2>
+
+<form method="GET">
+
+    <input type="text" name="search" placeholder="Search employee">
+
+    <button type="submit">Search</button>
+
+</form>
+
+<br>
+
+<a href="/add_employee" class="btn">Add Employee</a>
+
+<table>
+
+    <tr>
+
+        <th>ID</th>
+
+        <th>Name</th>
+
+        <th>Username</th>
+
+        <th>Role</th>
+
+        <th>Action</th>
+
+    </tr>
+
+    {% for user in users %}
+
+    <tr>
+
+        <td>{{ user[0] }}</td>
+
+        <td>{{ user[1] }}</td>
+
+        <td>{{ user[2] }}</td>
+
+        <td>{{ user[4] }}</td>
+
+        <td>
+
+            <a href="/delete_employee/{{ user[0] }}" class="danger">Delete</a>
+
+        </td>
+
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Enterprise Portal</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Enterprise Internal Portal</h2>
+
+    <p style="text-align:center;">Secure Corporate Access System</p>
+
+    <div class="link">
+
+        <a href="{{ url_for('login') }}">
+
+            <button>Login</button>
+
+        </a>
+
+        <br><br>
+
+        <a href="{{ url_for('register') }}">New User? Register</a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

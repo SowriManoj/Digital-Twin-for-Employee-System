@@ -1,0 +1,67 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2>Digital Twin Simulation Panel</h2>
+
+<div>
+
+<a href="/simulate_attack/bruteforce">
+
+<button>Simulate Brute Force Attack</button>
+
+</a>
+
+<a href="/simulate_attack/sql">
+
+<button>Simulate SQL Injection Attack</button>
+
+</a>
+
+<a href="/simulate_attack/failed">
+
+<button>Simulate Failed Login</button>
+
+</a>
+
+</div>
+
+<br>
+
+<table>
+
+<tr>
+
+<th>ID</th>
+
+<th>User</th>
+
+<th>Action</th>
+
+<th>Risk</th>
+
+<th>Timestamp</th>
+
+</tr>
+
+{% for log in twin_logs %}
+
+<tr>
+
+<td>{{ log[0] }}</td>
+
+<td>{{ log[1] }}</td>
+
+<td>{{ log[2] }}</td>
+
+<td>{{ log[3] }}</td>
+
+<td>{{ log[4] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

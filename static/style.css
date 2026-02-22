@@ -1,0 +1,173 @@
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+}
+
+.layout {
+
+    display: flex;
+
+    min-height: 100vh;
+
+}
+
+.sidebar {
+
+    width: 220px;
+
+    background: #111;
+
+    color: white;
+
+    padding: 30px;
+
+}
+
+.sidebar ul {
+
+    list-style: none;
+
+    padding: 0;
+
+}
+
+.sidebar ul li {
+
+    margin-bottom: 15px;
+
+}
+
+.sidebar ul li a {
+
+    text-decoration: none;
+
+    color: #ccc;
+
+}
+
+.sidebar ul li a:hover {
+
+    color: #00f5a0;
+
+}
+
+.main-content {
+
+    flex: 1;
+
+    padding: 40px;
+
+    background: linear-gradient(to right, #141e30, #243b55);
+
+    color: white;
+
+}
+
+.cards {
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+.card {
+
+    background: rgba(255,255,255,0.1);
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    width: 200px;
+
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+}
+
+th, td {
+
+    padding: 10px;
+
+}
+
+th {
+
+    background: rgba(255,255,255,0.2);
+
+}
+
+.auth-page {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 100vh;
+
+    background: #141e30;
+
+}
+
+.auth-box {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+}
+
+input, select {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 10px;
+
+}
+
+button {
+
+    padding: 10px;
+
+    background: #00c9a7;
+
+    border: none;
+
+    color: white;
+
+}
+
+.btn {
+
+    padding: 8px;
+
+    background: #00c9a7;
+
+    color: white;
+
+    text-decoration: none;
+
+}
+
+.danger {
+
+    color: red;
+
+}
